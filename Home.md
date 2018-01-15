@@ -6,4 +6,4 @@ ObjectView.py is written for the excellent Pythonista 3 IDE on iOS using the Pyt
 
 Here is a screenshot of the Pythonista IDE I used to write this:
 
-![Pythonista 3](ObjectView/Images/F8742F80-483E-444A-8D71-112F385DFB9B.png)
+![ObjectView](/Images/F8742F80-483E-444A-8D71-112F385DFB9B.png)
